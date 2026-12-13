@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Recepción Hotelera",
+  "description": "Sistema integral de gestión hotelera en español para practicar recepción, disponibilidad, ingresos, egresos, facturación y auditoría nocturna de forma local.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
